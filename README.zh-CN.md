@@ -14,7 +14,7 @@
 
 [English](README.md) | **简体中文**
 
-[下载最新正式版](https://github.com/yuexiaoliang/sit-break/releases/latest) · [v0.8.0 更新说明](docs/releases/v0.8.0.md) · [试一次休息](#试一次休息) · [工作日休息示例](docs/schedules.md#工作日休息示例)
+[下载最新正式版](https://github.com/yuexiaoliang/sit-break/releases/latest) · [v0.8.0 更新说明](docs/releases/v0.8.0.md) · [试一次休息](#试一次休息) · [工作间歇动一动](#工作间歇动一动) · [工作日休息示例](docs/schedules.md#工作日休息示例)
 
 ## v0.8.0 有什么变化
 
@@ -94,6 +94,26 @@ macOS 使用本地 ad-hoc 签名，尚未经过 Apple 公证；Windows 安装包
 下图是 Windows v0.8.0 的实际休息浮窗，倒计时从 1:00 开始。
 
 ![Sit Break 在 Windows 上显示 1:00 倒计时和「起来走几步」「接一杯水」](docs/screenshots/first-break/windows-countdown.png)
+
+### 工作间歇动一动
+
+开工时间不固定时，可以用简单计时按时长重复提醒。
+
+1. 打开「设置」，在「计时与休息」选「简单计时」。工作设为 **25 分钟**，休息设为 **2 分钟**。
+2. 打开「提醒内容」，点「添加提醒」。把下面两行填在同一条的「提醒小字」里，然后点「保存设置」。
+
+   ```text
+   起身走几步
+   轻轻活动肩背
+   ```
+
+3. 提醒出现后点「开始休息 2 分钟」。两项活动共用从这一刻开始的两分钟。倒计时结束后，自动开始下一轮工作。
+
+想从现在重新计时，可在菜单栏或托盘面板点「重置计时」。如果保存了多条提醒，应用每次只选其中一条。被选中的这组文字会一起显示。
+
+下图是 Windows 上 Sit Break v0.8.0 的实际休息浮窗。
+
+![Windows 休息浮窗显示 2:00 倒计时和两行活动「起身走几步」「轻轻活动肩背」](docs/screenshots/short-break/windows-countdown.png)
 
 ### 日程计时
 

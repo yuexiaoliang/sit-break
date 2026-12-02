@@ -14,7 +14,7 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-[Download the latest release](https://github.com/yuexiaoliang/sit-break/releases/latest) · [v0.8.0 release notes](docs/releases/v0.8.0.en.md) · [Try your first break](#try-your-first-break) · [Workday break example](docs/schedules.en.md#workday-break-example)
+[Download the latest release](https://github.com/yuexiaoliang/sit-break/releases/latest) · [v0.8.0 release notes](docs/releases/v0.8.0.en.md) · [Try your first break](#try-your-first-break) · [Take short movement breaks](#take-short-movement-breaks) · [Workday break example](docs/schedules.en.md#workday-break-example)
 
 ## What's New in v0.8.0
 
@@ -94,6 +94,26 @@ When work ends, a reminder appears first. The break countdown starts only after 
 The screenshot shows the Chinese interface on Windows v0.8.0.
 
 ![Sit Break on Windows showing the start of a one-minute break with two activity prompts](docs/screenshots/first-break/windows-countdown.png)
+
+### Take short movement breaks
+
+When your start time varies, use Simple timer to repeat the same work and break lengths.
+
+1. Open Settings and select **Simple timer** under **Work & breaks**. Enter **25 minutes** for work and **2 minutes** for the break.
+2. Open **Reminders** and select **Add reminder**. Put both lines below in the same **Reminder tips** field, then select **Save settings**.
+
+   ```text
+   Stand up and walk a few steps
+   Move your shoulders and upper back
+   ```
+
+3. When the reminder appears, select **Take a break (2 min)**. Both activities share the full two minutes from that moment. The next work period starts when the countdown ends.
+
+To begin a fresh work period now, select **Reset** in the menu bar or tray panel. If you keep several reminders, Sit Break picks one entry each time and shows its lines together.
+
+The screenshot shows the Chinese interface of Sit Break v0.8.0 on Windows.
+
+![Sit Break on Windows with a 2:00 countdown and two activities in the same break](docs/screenshots/short-break/windows-countdown.png)
 
 ### Scheduled Timer
 
